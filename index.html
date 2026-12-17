@@ -3,143 +3,139 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Marina Valmont · Official Site</title>
-  <meta name="description" content="Marina Valmont: Canadian TV personality, Naked News anchor since 2012, cosplayer, streamer and proud comic-book nerd.">
-  <meta property="og:title" content="Marina Valmont · Official Site">
-  <meta property="og:description" content="Canadian TV personality, cosplayer, streamer and proud comic-book nerd. Come hang out.">
+  <title>Valmont Production · International Red Carpet Interviews</title>
+  <meta name="description" content="Valmont Production: international red carpet interviews with Marina Valmont. Celebrities, fashion, art and entertainment. Meaningful conversations.">
+  <meta property="og:title" content="Valmont Production">
+  <meta property="og:description" content="International red carpet interviews. Celebrities · Fashion · Art · Entertainment.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://valmontproduction.com/">
-  <meta property="og:image" content="https://valmontproduction.com/images/marina.jpg">
+  <meta property="og:image" content="https://valmontproduction.com/images/hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+  <!-- ============ TOP BAR ============ -->
+  <nav class="topbar">
+    <a href="#top" class="wordmark">
+      <!-- Swap for the real logo: <img src="images/logo.png" alt="Valmont Production"> -->
+      <span class="mono">M</span><span>Valmont Production</span>
+    </a>
+    <div class="topnav">
+      <a href="#work">Work</a>
+      <a href="#host">Host</a>
+      <a href="#contact" class="pill">Book an interview</a>
+    </div>
+  </nav>
+
   <!-- ============ HERO ============ -->
-  <header class="hero">
+  <header class="hero" id="top">
     <div class="hero-photo">
-      <!-- Drop a photo at images/marina.jpg (portrait, ~1200px tall). Until then a colour panel shows. -->
-      <img src="images/marina.jpg" alt="Marina Valmont" onerror="this.closest('.hero').classList.add('no-photo'); this.remove()">
+      <!-- Hero photo goes at images/hero.jpg (landscape, 2000px+ wide, Marina with mic on a red carpet works best). -->
+      <img src="images/hero.jpg" alt="Marina Valmont interviewing on the red carpet" onerror="this.closest('.hero').classList.add('no-photo'); this.remove()">
     </div>
     <div class="hero-text">
-      <p class="eyebrow">Valmont Production presents</p>
-      <h1>Marina<br>Valmont</h1>
-      <p class="tagline">Canadian TV personality · Naked News anchor · Cosplayer · Streamer</p>
-      <p class="lead">On the news desk since 2012, on stream most weeks, and at the next Comic-Con in a cape. Come hang out.</p>
-
-      <!-- ============ SOCIAL LINKS (edit handles here) ============ -->
-      <nav class="socials" aria-label="Social links">
-        <a href="https://www.instagram.com/marinavalmont/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@iammarinavalmont" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://www.youtube.com/@MarinaValmont" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.twitch.tv/marinavalmont" target="_blank" rel="noopener">Twitch</a>
-        <a href="https://x.com/MarinaValmont" target="_blank" rel="noopener">X</a>
-      </nav>
+      <p class="eyebrow">Valmont Production</p>
+      <h1>International<br>Red Carpet<br><em>Interviews</em></h1>
+      <p class="lead">Celebrities · Fashion · Art · Entertainment</p>
+      <p class="sub">Meaningful conversations, hosted by Marina Valmont.</p>
+      <div class="cta">
+        <a class="button" href="#contact">Book an interview</a>
+        <a class="button ghost" href="https://www.instagram.com/valmontproduction/" target="_blank" rel="noopener">Follow @valmontproduction</a>
+      </div>
     </div>
   </header>
 
   <main>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <h2>About</h2>
-      <div class="about-grid">
-        <p>Marina is a Toronto-area TV personality who has anchored Naked News since 2012. Off the news desk she streams on Twitch, makes vlogs, travel diaries and cosplay deep dives on YouTube, and shows up at Comic-Cons and fan expos across North America, usually as Batgirl or Harley Quinn.</p>
-        <p>She's a lifelong Batman fan, a brown belt in Tae Kwon Do, and an outspoken advocate for mental health. Before television she worked as a model, dancer and pageant competitor, and she still produces her own projects under Valmont Production.</p>
-      </div>
-      <ul class="facts">
-        <li><strong>2012</strong><span>On air since</span></li>
-        <li><strong>Brown belt</strong><span>Tae Kwon Do</span></li>
-        <li><strong>Batgirl</strong><span>Favourite cosplay</span></li>
-        <li><strong>Toronto</strong><span>Home base</span></li>
-      </ul>
-    </section>
-
-    <!-- ============ WATCH ============ -->
-    <section id="watch" class="section">
-      <h2>Watch</h2>
-      <div class="cards">
-        <a class="card yt" href="https://www.youtube.com/@MarinaValmont" target="_blank" rel="noopener">
-          <span class="card-label">YouTube</span>
-          <span class="card-title">Vlogs, cosplay deep dives, travel and interviews</span>
-          <span class="card-cta">Subscribe →</span>
-        </a>
-        <a class="card tw" href="https://www.twitch.tv/marinavalmont" target="_blank" rel="noopener">
-          <span class="card-label">Twitch</span>
-          <span class="card-title">Live streams, games and hangouts with the chat</span>
-          <span class="card-cta">See if she's live →</span>
-        </a>
-        <a class="card tt" href="https://www.tiktok.com/@iammarinavalmont" target="_blank" rel="noopener">
-          <span class="card-label">TikTok</span>
-          <span class="card-title">Short clips, behind the scenes and cosplay reveals</span>
-          <span class="card-cta">Follow →</span>
-        </a>
+    <!-- ============ WHAT WE DO ============ -->
+    <section class="section" id="services">
+      <p class="kicker">What we do</p>
+      <h2>Stories from the carpet</h2>
+      <div class="services">
+        <article>
+          <h3>Red carpet interviews</h3>
+          <p>Quick, warm, on-camera conversations with talent at premieres, award shows and galas.</p>
+        </article>
+        <article>
+          <h3>Event &amp; festival coverage</h3>
+          <p>Fashion weeks, expos and conventions, covered on location in North America and Europe.</p>
+        </article>
+        <article>
+          <h3>Fashion &amp; art features</h3>
+          <p>Designers, artists and creators, in their own words.</p>
+        </article>
+        <article>
+          <h3>Brand partnerships</h3>
+          <p>Hosted segments and social content for brands and events, shared with an audience of 76K+.</p>
+        </article>
       </div>
     </section>
 
-    <!-- ============ AS SEEN IN ============ -->
-    <section id="press" class="section">
-      <h2>As seen in</h2>
-      <ul class="press">
-        <li>Naked News</li>
-        <li>Playboy Czech</li>
-        <li>XBIZ</li>
-        <li>Get Schooled podcast</li>
-        <li>Hustlers 2 Housewives podcast</li>
-      </ul>
+    <!-- ============ RECENT WORK (one <a class="work"> per video) ============ -->
+    <section class="section" id="work">
+      <p class="kicker">Recent work</p>
+      <h2>On location</h2>
+      <div class="work-grid">
+        <a class="work" href="https://www.youtube.com/watch?v=SX0ibJrXl_k" target="_blank" rel="noopener">
+          <span class="work-tag">Fashion</span>
+          <span class="work-title">FAT · Fashion Art Toronto</span>
+        </a>
+        <a class="work" href="https://www.youtube.com/watch?v=b5YEy7H3tZ4" target="_blank" rel="noopener">
+          <span class="work-tag">Fashion</span>
+          <span class="work-title">Start Up Fashion Week</span>
+        </a>
+        <a class="work" href="https://www.youtube.com/watch?v=JvNpsAuzIeE" target="_blank" rel="noopener">
+          <span class="work-tag">Pop culture</span>
+          <span class="work-title">Cosplay interviews at Fan Expo Toronto</span>
+        </a>
+        <a class="work" href="https://www.youtube.com/watch?v=Ip9G3uk0qNc" target="_blank" rel="noopener">
+          <span class="work-tag">Expo</span>
+          <span class="work-title">RV &amp; Camping Expo Toronto</span>
+        </a>
+      </div>
+      <p class="more"><a href="https://www.instagram.com/valmontproduction/" target="_blank" rel="noopener">See every interview on Instagram →</a></p>
     </section>
 
-    <!-- ============ EVENTS (add one <li> per event, newest first) ============ -->
-    <section id="events" class="section">
-      <h2>Events</h2>
-      <ul class="events">
-        <!--
-        Example:
-        <li>
-          <time>Mar 14–16, 2027</time>
-          <span class="event-name">Fan Expo Toronto</span>
-          <span class="event-place">Metro Toronto Convention Centre · Signing table</span>
-        </li>
-        -->
-        <li class="events-empty">New convention and signing dates are coming soon. Follow on Instagram for announcements.</li>
-      </ul>
+    <!-- ============ HOST ============ -->
+    <section class="section host" id="host">
+      <div class="host-photo">
+        <!-- Optional portrait at images/marina.jpg -->
+        <img src="images/marina.jpg" alt="Marina Valmont" onerror="this.parentElement.classList.add('empty'); this.remove()">
+      </div>
+      <div>
+        <p class="kicker">Your host</p>
+        <h2>Marina Valmont</h2>
+        <p>Marina is a Toronto-based TV host and interviewer who has spent more than a decade in front of the camera. She has covered red carpets, festivals and fashion weeks across North America and Europe, and she's known for putting guests at ease and getting the real story.</p>
+        <p>Off the carpet she's a cosplayer, streamer, comic-book fan and brown belt in Tae Kwon Do.</p>
+        <nav class="socials" aria-label="Marina's social links">
+          <a href="https://www.instagram.com/marinavalmont/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@MarinaValmont" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.tiktok.com/@iammarinavalmont" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.twitch.tv/marinavalmont" target="_blank" rel="noopener">Twitch</a>
+          <a href="https://x.com/MarinaValmont" target="_blank" rel="noopener">X</a>
+        </nav>
+      </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section contact">
-      <h2>Bookings &amp; press</h2>
-      <p>For appearances, collaborations, brand partnerships and interviews, get in touch with Valmont Production.</p>
+    <section class="section contact" id="contact">
+      <p class="kicker">Bookings &amp; partnerships</p>
+      <h2>Let's talk</h2>
+      <p>Hosting an event, launching a collection or looking for on-camera coverage? Get in touch.</p>
       <a class="button" href="mailto:contact@valmontproduction.com">contact@valmontproduction.com</a>
-    </section>
-
-    <!-- ============ 18+ (hidden until visitor confirms age) ============ -->
-    <section id="exclusive" class="section gate">
-      <h2>Exclusive content</h2>
-      <div class="gate-locked">
-        <p>This section links to content for adults only.</p>
-        <button type="button" class="button outline" id="age-ok">I'm 18 or older, show me</button>
-      </div>
-      <div class="gate-open" hidden>
-        <a class="button" href="https://tempted.com/profile/MarinaValmont" target="_blank" rel="noopener">Marina on Tempted</a>
-      </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <p>© <span id="year">2026</span> Valmont Production · valmontproduction.com</p>
+    <p><span class="mono small">M</span> © <span id="year">2026</span> Valmont Production · Toronto</p>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    document.getElementById('age-ok').addEventListener('click', function () {
-      document.querySelector('.gate-locked').hidden = true;
-      document.querySelector('.gate-open').hidden = false;
-    });
-  </script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
